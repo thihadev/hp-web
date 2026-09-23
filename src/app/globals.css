@@ -1,0 +1,228 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  /* Clean light theme */
+  --c-bg: 244 246 251;
+  --c-panel: 255 255 255;
+  --c-ink: 13 17 38;
+  --hp-dark: #05050f;
+  --hp-card: #101128;
+  --hp-blue: #0d2b8e;
+  --hp-pink: #e91e8c;
+  --hp-cyan: #00f2fe;
+  --hp-neon: #39ff14;
+  --header-height: 64px;
+}
+
+.dark {
+  color-scheme: dark;
+  /* Same deep cinematic dark as before */
+  --c-bg: 5 5 15;
+  --c-panel: 16 17 40;
+  --c-ink: 255 255 255;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply antialiased;
+  background-color: rgb(var(--c-bg));
+  color: rgb(var(--c-ink));
+  font-size: 14.5px;
+  line-height: 1.6;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  @apply transition-colors duration-200;
+}
+
+/* Standard focus state (brand pink) — applies site-wide in both modes */
+:focus-visible {
+  outline: 2px solid #e91e8c;
+  outline-offset: 2px;
+}
+
+::selection {
+  background: rgba(233, 30, 140, 0.35);
+}
+
+.glass-panel {
+  border: 1px solid rgb(var(--c-ink) / 0.1);
+  background-color: rgb(var(--c-ink) / 0.05);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+.container-shell {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.section-pad {
+  @apply py-10 md:py-14 lg:py-16;
+}
+
+/* Consistent inner-page hero header */
+.page-hero {
+  @apply border-b border-ink/10 px-4 py-10 text-center sm:px-6 sm:py-12;
+}
+
+.page-hero h1 {
+  @apply mx-auto mb-3 max-w-3xl text-[21px] font-extrabold leading-snug sm:text-[26px] lg:text-[30px];
+}
+
+.page-hero p {
+  @apply mx-auto max-w-[600px] text-[14px] leading-relaxed text-ink/65 sm:text-[14.5px];
+}
+
+.hero-shell {
+  background:
+    linear-gradient(90deg, rgba(5, 5, 15, 0.96) 0%, rgba(5, 5, 15, 0.72) 42%, rgba(5, 5, 15, 0.28) 100%),
+    var(--hero-image);
+  background-size: cover;
+  background-position: center;
+}
+
+.marquee {
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+}
+
+.marquee-track {
+  animation: marquee 28s linear infinite;
+}
+
+.social-marquee-track {
+  animation: social-marquee 60s linear infinite;
+  will-change: transform;
+}
+
+.social-marquee-group {
+  flex: 0 0 auto;
+}
+
+.social-pill {
+  min-width: max-content;
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.animate-glow-pulse {
+  animation: glow-pulse 1.6s ease-in-out infinite;
+}
+
+/* Gentle infinite float for social icons */
+.animate-social-float {
+  animation: social-float 3s ease-in-out infinite;
+  will-change: transform;
+}
+
+.btn-sport-cta {
+  background: linear-gradient(90deg, #00f2fe 0%, #4facfe 100%);
+  color: #05050f;
+}
+
+.btn-movie-cta {
+  background: linear-gradient(90deg, #f355da 0%, #e91e8c 100%);
+  color: #ffffff;
+}
+
+.btn-app-cta {
+  background: linear-gradient(90deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+}
+
+.btn-tv-cta {
+  background: linear-gradient(90deg, #ff6b00 0%, #ff3d00 100%);
+  color: #ffffff;
+}
+
+.btn-cinema-cta {
+  background: linear-gradient(90deg, #ffd600 0%, #ffa000 100%);
+  color: #05050f;
+}
+
+.btn-sport-cta,
+.btn-movie-cta,
+.btn-app-cta,
+.btn-tv-cta,
+.btn-cinema-cta {
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.05);
+}
+
+.btn-sport-cta:hover,
+.btn-movie-cta:hover,
+.btn-app-cta:hover,
+.btn-tv-cta:hover,
+.btn-cinema-cta:hover {
+  transform: scale(1.04);
+}
+
+@keyframes scroll-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.animate-scroll-left {
+  display: inline-block;
+  animation: scroll-left 24s linear infinite;
+}
+
+@keyframes glow-pulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 0 rgba(0, 242, 254, 0.3));
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 12px rgba(0, 242, 254, 0.9));
+    transform: scale(1.08);
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes social-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes social-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
