@@ -14,7 +14,17 @@ export const site = {
   }
 } as const;
 
-export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com";
+function resolveSiteUrl(): string {
+  // Empty string env vars (common on Vercel when unset) must NOT pass through —
+  // `new URL(path, "")` throws ERR_INVALID_URL and breaks the build.
+  const explicit = (process.env.NEXT_PUBLIC_SITE_URL ?? "").trim();
+  if (explicit) return explicit;
+  const vercel = (process.env.VERCEL_URL ?? "").trim();
+  if (vercel) return `https://${vercel}`;
+  return "https://example.com";
+}
+
+export const siteUrl = resolveSiteUrl();
 
 export const bannerSlides: BannerSlide[] = [
   {

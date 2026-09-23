@@ -9,7 +9,13 @@ export function createMetadata(input: {
 }): Metadata {
   const path = input.path ?? "/";
   const description = input.description ?? site.description;
-  const url = new URL(path, siteUrl).toString();
+  let url: string;
+  try {
+    url = new URL(path, siteUrl).toString();
+  } catch {
+    // Last-resort guard so a bad base URL can never break the build
+    url = `https://example.com${path.startsWith("/") ? path : `/${path}`}`;
+  }
 
   return {
     title: input.title,
