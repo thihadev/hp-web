@@ -33,7 +33,7 @@ export function AppDownload() {
             <div className="flex flex-wrap gap-x-5 gap-y-2.5">
               {appFeatures.map((f) => (
                 <span key={f.label} className="flex items-center gap-2 text-[13.5px] font-semibold text-white/85">
-                  <i className={`ti ${f.icon} text-[#00F2FE] text-base`} />
+                  <i className={`ti ${f.icon} text-[#00F2FE]`} />
                   {f.label}
                 </span>
               ))}

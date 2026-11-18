@@ -26,6 +26,7 @@ export type LivestreamCard = {
   from: string;
   to: string;
   category: TvFilterKey;
+  href?: string;
 };
 
 export type ChartItem = {

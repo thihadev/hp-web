@@ -17,14 +17,15 @@ export const socialItems: SocialItem[] = [
 // ─── Broadcast & Livestream Cards ──────────────────────────────────────────
 export const livestreamCards: LivestreamCard[] = [
   {
-    title: "Let's Meet 4PM Talkshow",
-    sub: "ညနေ ၄:၀၀ – ၅:၃၀",
-    tag: "TODAY 4:00 PM",
+    title: "Amma နဲ့ ဆုံကြတဲ့ 🔴 Let's Meet 4PM",
+    sub: "🎮Commentator, Panelist, Host အဖြစ် Myanmar Esports လောကမှာ အတွေ့အကြုံအများကြီးရှိခဲ့တဲ့ Amma နဲ့ စကားတွေပြောကြမယ်။",
+    tag: "28 Aug 2026 4:00 PM",
     tagBg: "bg-[#FFA700]",
     icon: "ti-microphone",
     from: "#230533",
     to: "#E91E8C",
-    category: "lets-meet-4pm"
+    category: "lets-meet-4pm",
+    href: "https://www.youtube.com/live/pbXRPlsIDy8?si=0-6G8QVZDijlm1vz"
   },
   {
     title: "Let's Meet 4PM — Highlight Reel",
@@ -34,7 +35,8 @@ export const livestreamCards: LivestreamCard[] = [
     icon: "ti-player-play",
     from: "#3a0a20",
     to: "#c0145a",
-    category: "lets-meet-4pm"
+    category: "lets-meet-4pm",
+    href: "https://www.youtube.com/@HEYPlayMyanmar"
   },
   {
     title: "Let's Meet 4PM — Special Guest",
@@ -44,7 +46,8 @@ export const livestreamCards: LivestreamCard[] = [
     icon: "ti-star",
     from: "#1a0530",
     to: "#8e0d5a",
-    category: "lets-meet-4pm"
+    category: "lets-meet-4pm",
+    href: "https://www.facebook.com/HEYPlayMyanmar"
   },
   // Premier League
   {
@@ -55,17 +58,19 @@ export const livestreamCards: LivestreamCard[] = [
     icon: "ti-ball-football",
     from: "#051e12",
     to: "#11894d",
-    category: "hp-sport"
+    category: "hp-sport",
+    href: "https://www.youtube.com/@HEYPlayMyanmar"
   },
   {
     title: "Premier League Preview Show",
-    sub: "ပွဲမတိုင်မီ နာရီဝက်ခြင်း သုံးသပ်ချက်",
+    sub: "ပွဲမတိုင်မီ သုံးသပ်ချက်",
     tag: "PRE-MATCH",
     tagBg: "bg-[#0D2B8E]",
     icon: "ti-analyze",
     from: "#051020",
     to: "#0a3060",
-    category: "hp-sport"
+    category: "hp-sport",
+    href: "https://www.youtube.com/@HEYPlayMyanmar"
   },
 
 ];

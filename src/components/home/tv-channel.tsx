@@ -204,10 +204,14 @@ export function TvChannel() {
 
 function LivestreamCardItem({ card }: { card: LivestreamCard }) {
   return (
-    <motion.div
+    <motion.a
+      href={card.href || "#"}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={card.title}
       whileHover={{ y: -4, scale: 1.015 }}
       transition={{ type: "spring", stiffness: 300, damping: 20 }}
-      className="cursor-pointer overflow-hidden rounded-2xl border border-ink/10 bg-panel transition-all hover:border-[#E91E8C]/50 hover:shadow-xl hover:shadow-[#E91E8C]/10"
+      className="block cursor-pointer overflow-hidden rounded-2xl border border-ink/10 bg-panel transition-all hover:border-[#E91E8C]/50 hover:shadow-xl hover:shadow-[#E91E8C]/10"
     >
       <div
         className="relative flex aspect-video w-full items-center justify-center overflow-hidden"
@@ -226,7 +230,7 @@ function LivestreamCardItem({ card }: { card: LivestreamCard }) {
         <div className="text-[13.5px] font-bold text-ink">{card.title}</div>
         <div className="mt-0.5 text-[12.5px] text-ink/55">{card.sub}</div>
       </div>
-    </motion.div>
+    </motion.a>
   );
 }
 
