@@ -360,10 +360,6 @@ export function LivePlayer({
             />
           </button>
 
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E91E8C]/40 bg-[#E91E8C]/15 px-2.5 py-1 text-[11px] font-extrabold tracking-wider text-white">
-            <span className="h-2 w-2 animate-pulse rounded-full bg-[#E91E8C] shadow-[0_0_8px_#E91E8C]" />
-            LIVE
-          </span>
         </div>
 
         {/* Right: Volume + Zoom In/Out (Fullscreen) */}
