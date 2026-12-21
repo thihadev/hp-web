@@ -13,8 +13,8 @@ export function SocialSection() {
       <div className="container-shell relative">
         <div className="relative">
           {/* Edge fades — slimmer on mobile */}
-          <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 bg-gradient-to-r from-base to-transparent sm:w-24" />
-          <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 bg-gradient-to-l from-base to-transparent sm:w-24" />
+          <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 sm:w-24" />
+          <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 sm:w-24" />
 
           <div className="space-y-4">
             <div className="overflow-hidden">

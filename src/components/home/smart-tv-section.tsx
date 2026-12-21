@@ -23,9 +23,9 @@ export function SmartTvSection() {
             <span className="text-white">Enjoy HEY Play on</span>{" "}
             <span className="text-[#E91E8C]">your TV screen</span>
           </h2>
-          <p className="mx-auto mb-8 max-w-[480px] text-[14px] leading-relaxed text-white/70 sm:text-[14.5px]">
-            မိုဘိုင်းဖုန်းပေါ်တွင်သာမက Android TV screens
-            များပေါ်တွင်လည်း တိုက်ရိုက်ချိတ်ဆက်ကြည့်ရှုလိုက်ပါ။
+          <p className="mx-auto mb-8 text-[14px] leading-relaxed text-white/70 sm:text-[14.5px]">
+            Application တွင်သာမက HEY Play TV Channel တွင်လည်း နေ့စဥ်ကြည့်ရှုနိုင်ပါသည်။
+            <br />Digital Free to Air (UHF Channel 31, 554 MHz)
           </p>
         </div>
 
@@ -40,9 +40,7 @@ export function SmartTvSection() {
               transition={{ delay: i * 0.08, duration: 0.5 }}
               whileHover={{ scale: 1.05, y: -3 }}
             >
-              <Link
-                href={d.link}
-                target="_blank"
+              <div
                 className="flex flex-col items-center gap-2 rounded-2xl border border-white/10 bg-white/5 px-4 py-4 backdrop-blur-sm transition-all hover:border-[#E91E8C]/60 hover:bg-white/10 hover:shadow-lg hover:shadow-[#E91E8C]/10 sm:px-8 sm:py-5"
               >
                 <i
@@ -50,7 +48,7 @@ export function SmartTvSection() {
                   style={{ color: d.color }}
                 />
                 <span className="text-[12.5px] font-bold text-white/85 sm:text-[13px]">{d.label}</span>
-              </Link>
+              </div>
             </motion.div>
           ))}
         </div>

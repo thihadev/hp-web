@@ -106,8 +106,8 @@ export const storeButtons = [
 
 // ─── TV / Smart TV Section ─────────────────────────────────────────────────
 export const tvDevices = [
-  { link: "https://www.facebook.com/HEYPlayMyanmar", icon: "ti-device-mobile", color: "#E91E8C", label: "HEY Play App" },
-  { link: "https://www.youtube.com/@HEYPlayMyanmar", icon: "ti-device-tv-old", color: "#00F2FE", label: "Smart TV Channel" }
+  { link: "https://www.facebook.com/HEYPlayMyanmar", icon: "ti-device-mobile", color: "#E91E8C", label: "Application" },
+  { link: "https://www.youtube.com/@HEYPlayMyanmar", icon: "ti-device-tv-old", color: "#00F2FE", label: "TV Channel" }
 ] as const;
 
 // ─── FAQ Support Contacts ──────────────────────────────────────────────────

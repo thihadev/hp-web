@@ -3,7 +3,7 @@ import { getHomeContent } from "@/lib/repositories/site-repository";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
-  title: "HEY Play Myanmar - ဖျော်ဖြေမှုရသစုံပေး",
+  title: "HEY Play - ဖျော်ဖြေမှုရသစုံပေး",
   description: "Home page for HEY Play with original content, live sports, TV, and FAQs.",
   path: "/"
 });

@@ -8,9 +8,9 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const navItems = [
   { href: "/", label: "Home" },
+  { href: "/livetv", label: "Live TV" },
   { href: "/about", label: "About Us" },
   // { href: "/careers", label: "Career" },
-  { href: "/livetv", label: "TV Channel" },
   { href: "/faqs", label: "FAQs" },
   { href: "/advertise", label: "Advertise" }
 ];
@@ -53,13 +53,13 @@ export function SiteHeader() {
             ))}
           </div>
 
-          <div className="hidden lg:ml-6 lg:block">
+          {/* <div className="hidden lg:ml-6 lg:block">
             <ThemeToggle />
-          </div>
+          </div> */}
 
           {/* Mobile controls */}
           <div className="flex items-center gap-2 lg:hidden">
-            <ThemeToggle />
+            {/* <ThemeToggle /> */}
             <button 
               className="grid h-10 w-10 place-items-center rounded-full border border-ink/10 bg-ink/5 text-ink/80 hover:text-ink"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
