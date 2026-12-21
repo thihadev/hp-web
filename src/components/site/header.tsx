@@ -9,7 +9,8 @@ import { motion, AnimatePresence } from "framer-motion";
 const navItems = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About Us" },
-  { href: "/careers", label: "Career" },
+  // { href: "/careers", label: "Career" },
+  { href: "/livetv", label: "TV Channel" },
   { href: "/faqs", label: "FAQs" },
   { href: "/advertise", label: "Advertise" }
 ];

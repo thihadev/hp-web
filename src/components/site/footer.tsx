@@ -15,7 +15,7 @@ export function SiteFooter() {
               {site.description}
             </p>
             <div className="text-[13px] text-ink/60 flex items-center gap-2">
-              <i className="ti ti-mail text-[#E91E8C] text-base" />
+              <i className="ti ti-mail" />
               <a href={`mailto:${site.email}`} className="hover:text-ink transition-colors break-all">
                 {site.email}
               </a>

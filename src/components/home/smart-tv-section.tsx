@@ -24,7 +24,7 @@ export function SmartTvSection() {
             <span className="text-[#E91E8C]">your TV screen</span>
           </h2>
           <p className="mx-auto mb-8 max-w-[480px] text-[14px] leading-relaxed text-white/70 sm:text-[14.5px]">
-            မိုဘိုင်းဖုန်းပေါ်တွင်သာမက Smart TV များနှင့် Android TV screens
+            မိုဘိုင်းဖုန်းပေါ်တွင်သာမက Android TV screens
             များပေါ်တွင်လည်း တိုက်ရိုက်ချိတ်ဆက်ကြည့်ရှုလိုက်ပါ။
           </p>
         </div>
